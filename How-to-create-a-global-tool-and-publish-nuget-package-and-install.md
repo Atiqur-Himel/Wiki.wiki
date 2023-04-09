@@ -70,10 +70,7 @@ You must replace:
 -   `<USERNAME>`  with the name of your personal account on GitHub.
 -   `<TOKEN>`  with your personal access token (classic).
  
-**Note:** 
 
- - `<USERNAME> is : Atiqur-Himel`
- - `<TOKEN> is : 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`
 
 ***Push***
 
@@ -97,11 +94,7 @@ Now you can check on your Github repository
 
  ` - dotnet nuget add source https://nuget.pkg.github.com/<USERNAME>/index.json --name <NAME> --username <USERNAME> --password <PAT>`
  
- **Note:** 
 
- - `<USERNAME> is : Atiqur-Himel`
- - `<TOKEN> is : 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`
- - `<NAME> is AnyName`
 
 ### Add this code into csproj
 
