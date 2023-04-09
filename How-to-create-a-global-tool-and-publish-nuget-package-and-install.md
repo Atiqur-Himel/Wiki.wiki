@@ -74,7 +74,6 @@ You must replace:
 
  - `<USERNAME> is : Atiqur-Himel`
  - `<TOKEN> is : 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`
- - `<NAME> is AnyName`
 
 ***Push***
 
